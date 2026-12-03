@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.5.1] - 2026-12-03
+
+### Bug Fixes
+
+- **deps:** Update symfony/filesystem for CVE-2026-135803 (#31)
+
+### CI/CD
+
+- Auto-merge dependabot github-actions minor/patch (#27)
+- Sync dependabot-auto-merge with the approved template (#30)
+
+### Miscellaneous Tasks
+
+- **deps-dev:** Bump jeffersongoncalves/laravel-zero-api-client
+- **deps-dev:** Bump the composer-deps group with 3 updates
+
 ## [1.5.0] - 2026-11-04
 
 ### Dependencies
