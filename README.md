@@ -6,6 +6,9 @@
 
 # BB CLI
 
+> [!WARNING]
+> **Abandoned.** bb-cli is replaced by **[bb-rust](https://github.com/jeffersongoncalves/bb-rust)**: the same `bb` command as one native binary, no PHP needed, with the same commands, options and saved credentials. Install it with `scoop bucket add bb-rust https://github.com/jeffersongoncalves/bb-rust` then `scoop install bb-rust`, or download it from its [releases](https://github.com/jeffersongoncalves/bb-rust/releases). Run `composer global remove jeffersongoncalves/bb-cli` first so the two `bb` commands don't clash. This repository is archived and gets no more updates.
+
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/jeffersongoncalves)
 
 A modern Bitbucket Cloud CLI built with [Laravel Zero](https://laravel-zero.com/).
